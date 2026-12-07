@@ -1,0 +1,9 @@
+:1:hip_fatbin.cpp           :801 : 1160719971 us:  kpack_load_code_object failed with error: 13
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch; print(torch.ones(8, device='cuda'))
+                        ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device kernel image is invalid
+Search for `hipErrorInvalidImage' in https://rocm.docs.amd.com/projects/HIP/en/latest/index.html for more information.
+For more detailed error information, run with CUDA_LOG_FILE=stderr
+Device-side assertion tracking was not enabled by user.
